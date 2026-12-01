@@ -2,6 +2,22 @@
   "format": 1,
   "releases": [
     {
+      "id": "org.glimpse.bleach-bypass",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Bleach Bypass",
+        "description": "Silver retention and print contrast for a desaturated film look."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "aa255c2bf51b8a738b224d46919cfaaa48ca26ca705a91e511fe0ba704de5541",
+      "archiveSha256": "d8b170e310c9c0b2ca2d3ba0d41cd6f6c36fffc651c8e1a7ef92c1f6efeabc8c"
+    },
+    {
       "id": "org.glimpse.glow",
       "version": "1.0.0",
       "catalog": {
