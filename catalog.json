@@ -47,6 +47,22 @@
       ],
       "manifestSha256": "2da34dc320959fb1ee0992933f2936f5abe11ee28573dc5ad3ecab1ab5510a23",
       "archiveSha256": "4a8994b67a5024d02e04014bfbc8265de105f9236100894583c54593dd4da3fb"
+    },
+    {
+      "id": "org.glimpse.print-curve",
+      "version": "1.1.0",
+      "catalog": {
+        "name": "Print Curve",
+        "description": "Shape print contrast around an ACEScct pivot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "panel.html.v1",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "527ff5164f0d864464a05fad3e07b603671889b07900bb6421ec229b449c8c81",
+      "archiveSha256": "f6dceba74968f8b7c9763b3261ffa0591f4f0d80ebdea0096a9dcd015d47fe40"
     }
   ]
 }
