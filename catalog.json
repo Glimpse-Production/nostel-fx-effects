@@ -65,6 +65,23 @@
       "archiveSha256": "f6dceba74968f8b7c9763b3261ffa0591f4f0d80ebdea0096a9dcd015d47fe40"
     },
     {
+      "id": "org.glimpse.text-3d",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "3D Text",
+        "description": "Extruded titles with directional lighting and on-screen handles"
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "controls.eight.v1",
+        "geometry.extruded-text.v1",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "f7d84e4401b8c6624c482473ebe014bc032fa06da60bde7fc66a8fb032c25b95",
+      "archiveSha256": "ad11f5756e9d59b553233a50fbc643f832af54520747eabc571234cb3307488a"
+    },
+    {
       "id": "org.glimpse.volumetric-light",
       "version": "1.0.0",
       "catalog": {
