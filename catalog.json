@@ -63,6 +63,25 @@
       ],
       "manifestSha256": "527ff5164f0d864464a05fad3e07b603671889b07900bb6421ec229b449c8c81",
       "archiveSha256": "f6dceba74968f8b7c9763b3261ffa0591f4f0d80ebdea0096a9dcd015d47fe40"
+    },
+    {
+      "id": "org.glimpse.volumetric-light",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Volumetric Light",
+        "description": "Depth-aware haze and directional scattering from practical lights in the shot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "analysis.depth-anything-v2-small.v1",
+        "controls.eight.v1",
+        "panel.html.v1",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "edafbcfdd8f74f929765878200b202c50b1e7f4c779a488d960bdb9209b14140",
+      "archiveSha256": "6e3babc37ccd11430d17682b44a6b46c32174343529e7f87b01c617d2dacae97"
     }
   ]
 }
