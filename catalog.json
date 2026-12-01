@@ -149,6 +149,23 @@
       ],
       "manifestSha256": "e5c068cfb1fa61826833db7111153420ce4b31cdb4368245862940ff077c56fb",
       "archiveSha256": "b1b93781808936e01851c994c761f66f350a157f127f7233f910ac1a74fe00f0"
+    },
+    {
+      "id": "org.nostelfx.print-curve",
+      "version": "1.1.0",
+      "catalog": {
+        "name": "Print Curve",
+        "description": "Shape print contrast around an ACEScct pivot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "panel.html.v1",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "88f7488b89e44136cb765366b80fb6dd3769b91bfb367d416024c8c7581d8030",
+      "archiveSha256": "768717ccd36bc19423877676593a8b0b4ce8748de722c841f1a0e29f3e71a2e0"
     }
   ]
 }
