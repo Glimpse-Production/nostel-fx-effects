@@ -99,6 +99,23 @@
       ],
       "manifestSha256": "edafbcfdd8f74f929765878200b202c50b1e7f4c779a488d960bdb9209b14140",
       "archiveSha256": "6e3babc37ccd11430d17682b44a6b46c32174343529e7f87b01c617d2dacae97"
+    },
+    {
+      "id": "org.nostelfx.glow",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Glow",
+        "description": "A soft, scene-linear halo around bright details."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "1fd9e97479a1e928d307e090586c12bf8868eb85c034394f5337f900e195ea82",
+      "archiveSha256": "69d8dc68af1bd306d64b6cc989429b88e08f9d0d43ebe166034b440ad4432711"
     }
   ]
 }
