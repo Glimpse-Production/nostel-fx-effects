@@ -1,1 +1,21 @@
-{"format":1,"releases":[]}
+{
+  "format": 1,
+  "releases": [
+    {
+      "id": "org.glimpse.glow",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Glow",
+        "description": "A soft, scene-linear halo around bright details."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "3fa81310d72120eea8a05cf6880017340ddd84af8a9afcb485b8d58493097aae",
+      "archiveSha256": "db2c6a8dc5353eb3ecdac71a6bd05ec3ec82e941fdf268fb877dda260110e687"
+    }
+  ]
+}
