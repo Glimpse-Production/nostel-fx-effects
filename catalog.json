@@ -166,6 +166,26 @@
       ],
       "manifestSha256": "88f7488b89e44136cb765366b80fb6dd3769b91bfb367d416024c8c7581d8030",
       "archiveSha256": "768717ccd36bc19423877676593a8b0b4ce8748de722c841f1a0e29f3e71a2e0"
+    },
+    {
+      "id": "org.nostelfx.volumetric-light",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Volumetric Light",
+        "description": "Depth-aware haze and directional scattering from practical lights in the shot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "analysis.depth-anything-v2-small.v1",
+        "controls.eight.v1",
+        "panel.html.v1",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "45000a3255fcd1f25bc2eb8c82f7ce25bfed68211388bc15b6563b0a4089d597",
+      "archiveSha256": "97ad0b41c58cff2b3e345b0592c4b30fa36010b151703668a16c8375f08df712"
     }
   ]
 }
