@@ -101,6 +101,23 @@
       "archiveSha256": "6e3babc37ccd11430d17682b44a6b46c32174343529e7f87b01c617d2dacae97"
     },
     {
+      "id": "org.nostelfx.bleach-bypass",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Bleach Bypass",
+        "description": "Silver retention and print contrast for a desaturated film look."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "29b61a42f7dadaaf18bfaa3c5c9b26006d671d8c032ace52cc8bd21eb6874cc7",
+      "archiveSha256": "272f77fd4f6dca9cbcf598269998e540d42dc3ad28d24a947571945f5cf63956"
+    },
+    {
       "id": "org.nostelfx.glow",
       "version": "1.0.0",
       "catalog": {
