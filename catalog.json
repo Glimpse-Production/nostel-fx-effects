@@ -168,6 +168,24 @@
       "archiveSha256": "768717ccd36bc19423877676593a8b0b4ce8748de722c841f1a0e29f3e71a2e0"
     },
     {
+      "id": "org.nostelfx.text-3d",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "3D Text",
+        "description": "Extruded titles with directional lighting and on-screen handles"
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "controls.eight.v1",
+        "geometry.extruded-text.v1",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "7b691b01617d64188aafa8ee718bbd3fe98a8106986fc54cd50599db2a993795",
+      "archiveSha256": "896de0910d34fbd4bcbcd85320cfdd97d596125804eadddd54704bfa4cf2fe20"
+    },
+    {
       "id": "org.nostelfx.volumetric-light",
       "version": "1.0.0",
       "catalog": {
