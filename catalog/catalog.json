@@ -1,0 +1,209 @@
+{
+  "format": 1,
+  "releases": [
+    {
+      "id": "org.glimpse.bleach-bypass",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Bleach Bypass",
+        "description": "Silver retention and print contrast for a desaturated film look."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "aa255c2bf51b8a738b224d46919cfaaa48ca26ca705a91e511fe0ba704de5541",
+      "archiveSha256": "d8b170e310c9c0b2ca2d3ba0d41cd6f6c36fffc651c8e1a7ef92c1f6efeabc8c"
+    },
+    {
+      "id": "org.glimpse.glow",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Glow",
+        "description": "A soft, scene-linear halo around bright details."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "3fa81310d72120eea8a05cf6880017340ddd84af8a9afcb485b8d58493097aae",
+      "archiveSha256": "db2c6a8dc5353eb3ecdac71a6bd05ec3ec82e941fdf268fb877dda260110e687"
+    },
+    {
+      "id": "org.glimpse.print-curve",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Print Curve",
+        "description": "Shape print contrast around an ACEScct pivot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "2da34dc320959fb1ee0992933f2936f5abe11ee28573dc5ad3ecab1ab5510a23",
+      "archiveSha256": "4a8994b67a5024d02e04014bfbc8265de105f9236100894583c54593dd4da3fb"
+    },
+    {
+      "id": "org.glimpse.print-curve",
+      "version": "1.1.0",
+      "catalog": {
+        "name": "Print Curve",
+        "description": "Shape print contrast around an ACEScct pivot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "panel.html.v1",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "527ff5164f0d864464a05fad3e07b603671889b07900bb6421ec229b449c8c81",
+      "archiveSha256": "f6dceba74968f8b7c9763b3261ffa0591f4f0d80ebdea0096a9dcd015d47fe40"
+    },
+    {
+      "id": "org.glimpse.text-3d",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "3D Text",
+        "description": "Extruded titles with directional lighting and on-screen handles"
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "controls.eight.v1",
+        "geometry.extruded-text.v1",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "f7d84e4401b8c6624c482473ebe014bc032fa06da60bde7fc66a8fb032c25b95",
+      "archiveSha256": "ad11f5756e9d59b553233a50fbc643f832af54520747eabc571234cb3307488a"
+    },
+    {
+      "id": "org.glimpse.volumetric-light",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Volumetric Light",
+        "description": "Depth-aware haze and directional scattering from practical lights in the shot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "analysis.depth-anything-v2-small.v1",
+        "controls.eight.v1",
+        "panel.html.v1",
+        "release.spirv-ed25519.v1"
+      ],
+      "manifestSha256": "edafbcfdd8f74f929765878200b202c50b1e7f4c779a488d960bdb9209b14140",
+      "archiveSha256": "6e3babc37ccd11430d17682b44a6b46c32174343529e7f87b01c617d2dacae97"
+    },
+    {
+      "id": "org.nostelfx.bleach-bypass",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Bleach Bypass",
+        "description": "Silver retention and print contrast for a desaturated film look."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "29b61a42f7dadaaf18bfaa3c5c9b26006d671d8c032ace52cc8bd21eb6874cc7",
+      "archiveSha256": "272f77fd4f6dca9cbcf598269998e540d42dc3ad28d24a947571945f5cf63956"
+    },
+    {
+      "id": "org.nostelfx.glow",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Glow",
+        "description": "A soft, scene-linear halo around bright details."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "1fd9e97479a1e928d307e090586c12bf8868eb85c034394f5337f900e195ea82",
+      "archiveSha256": "69d8dc68af1bd306d64b6cc989429b88e08f9d0d43ebe166034b440ad4432711"
+    },
+    {
+      "id": "org.nostelfx.print-curve",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Print Curve",
+        "description": "Shape print contrast around an ACEScct pivot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "e5c068cfb1fa61826833db7111153420ce4b31cdb4368245862940ff077c56fb",
+      "archiveSha256": "b1b93781808936e01851c994c761f66f350a157f127f7233f910ac1a74fe00f0"
+    },
+    {
+      "id": "org.nostelfx.print-curve",
+      "version": "1.1.0",
+      "catalog": {
+        "name": "Print Curve",
+        "description": "Shape print contrast around an ACEScct pivot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "panel.html.v1",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "88f7488b89e44136cb765366b80fb6dd3769b91bfb367d416024c8c7581d8030",
+      "archiveSha256": "768717ccd36bc19423877676593a8b0b4ce8748de722c841f1a0e29f3e71a2e0"
+    },
+    {
+      "id": "org.nostelfx.text-3d",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "3D Text",
+        "description": "Extruded titles with directional lighting and on-screen handles"
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "controls.eight.v1",
+        "geometry.extruded-text.v1",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "7b691b01617d64188aafa8ee718bbd3fe98a8106986fc54cd50599db2a993795",
+      "archiveSha256": "896de0910d34fbd4bcbcd85320cfdd97d596125804eadddd54704bfa4cf2fe20"
+    },
+    {
+      "id": "org.nostelfx.volumetric-light",
+      "version": "1.0.0",
+      "catalog": {
+        "name": "Volumetric Light",
+        "description": "Depth-aware haze and directional scattering from practical lights in the shot."
+      },
+      "contract": 1,
+      "requires": [
+        "compute.rgba32f",
+        "pyramid.two-inputs",
+        "analysis.depth-anything-v2-small.v1",
+        "controls.eight.v1",
+        "panel.html.v1",
+        "release.spirv-ed25519.v1",
+        "release.nfx.v1"
+      ],
+      "manifestSha256": "45000a3255fcd1f25bc2eb8c82f7ce25bfed68211388bc15b6563b0a4089d597",
+      "archiveSha256": "97ad0b41c58cff2b3e345b0592c4b30fa36010b151703668a16c8375f08df712"
+    }
+  ]
+}
